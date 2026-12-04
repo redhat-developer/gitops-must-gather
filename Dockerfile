@@ -1,4 +1,4 @@
-FROM quay.io/openshift/origin-must-gather:5.1
+FROM quay.io/openshift/origin-must-gather:5.2
 
 # Save original gather script
 RUN mv /usr/bin/gather /usr/bin/gather_original
